@@ -1,4 +1,10 @@
-## Hi there 👋
+Hi, I'm Mohamed Afzhal Wahab
+AI & Data Science Student
+Founder Aspirant
+Projects:
+• AFXX Vision AI
+• AFXX Translate AI
+• NutriMood AI
 
 <!--
 **afzhal2007/afzhal2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
